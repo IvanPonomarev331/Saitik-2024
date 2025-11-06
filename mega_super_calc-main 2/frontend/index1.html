@@ -1,0 +1,75 @@
+<html>
+
+<head>
+    <title>Service</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    <script src = "https://code.jquery.com/jquery-3.5.1.min.js"></script>
+    <script src = "gen.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <div id = "main">
+        <div class="row">
+            <div class="col-lg-11 col-md-10 col-sm-9">
+                <ul class="nav nav-tabs" id="myTab" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="home-tab" data-bs-toggle="tab" data-bs-target="#home-tab-pane" type="button" role="tab" aria-controls="home-tab-pane" aria-selected="true" onclick='main_page()'>Главная страница</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="profile-tab" data-bs-toggle="tab" data-bs-target="#profile-tab-pane" type="button" role="tab" aria-controls="profile-tab-pane" aria-selected="false" onclick='tasks()'>Задача</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="contact-tab" data-bs-toggle="tab" data-bs-target="#contact-tab-pane" type="button" role="tab" aria-controls="contact-tab-pane" aria-selected="false" onclick='rating()'>История</button>
+                    </li>
+                </ul>
+                <div id="work_space"><div align = "center" class="row" style="margin-top:20px";>
+                    <div class="col-lg-2 col-md-11"></div>
+                    <div class="col-lg-3 col-md-11">
+                        <div class="card">
+                        <img src="unnamed.jpg" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="card-title">Лёгкий</h5>
+                                <p class="card-text">Примеры, содержащие основные математические операции, такие как сложение, вычитание, умножение и деление</p>
+                                <p class="card-text">Задачи позволят отточить навык быстрого счёта</p>
+                                <p class="card-text">Время на задачу: 1 минута</p>
+                                <a href="https://spacemath.xyz/osnovnie_operacii/" class="btn btn-primary">Почитать</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-11">
+                        <div class="card">
+                            <img src="GD.png" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="card-title">Средний</h5>
+                                <p class="card-text">Примеры, содержащие квадратные уравнения различной сложности. Ориентированно на учащихся 8 классов и старше</p>
+                                <p class="card-text">Задачи позволяют отточить навык решений квадратных уравнений, встречающихся в программе и старших классов</p>
+                                <p class="card-text">Время на задачу: 3 минуты</p>
+                                <a href="https://spacemath.xyz/kvadratnoe-uravnenie/" class="btn btn-primary">Почитать</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-11">
+                        <div class="card">
+                        <img src="Harder.webp" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="card-title">Сложный</h5>
+                                <p class="card-text">Примеры, содержащие тригонометрические и логарифмические функции. Ориентированно на учащихся старшей школы</p>
+                                <p class="card-text">Задачи позволяют отточить навык решений сложных математических примеров, отработать свойства функций и подготовиться к ЕГЭ</p>
+                                <p class="card-text">Время на задачу: 5 минут</p>
+                                <a href="https://bibl.nngasu.ru/electronicresources/uch-metod/ecology/842968.pdf" class="btn btn-primary">Почитать</a>
+                            </div>
+                        </div>
+                    </div>
+                </div></div>
+            </div>
+            <div align="right" class="col">
+                <button type="button" class="btn btn-primary" onclick='sign_out()'>Выйти</button>
+            </div>
+        </div>
+
+    </div>
+</body>
+
+</html>

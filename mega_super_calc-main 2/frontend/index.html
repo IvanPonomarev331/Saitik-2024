@@ -1,0 +1,87 @@
+<html>
+
+<head>
+    <title>Service</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    <script src = "https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src = "gen.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <div align = "right">
+        <div id = "signin">
+            <div class="btn-group" role="group">
+                <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                Авторизация
+                </button>
+                <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal1">
+                Регистрация
+                </button>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">Авторизация</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+                </div>
+                <div class="modal-body">
+                    <label class="form-label" id="Wg"></label>
+                    <div class="input-group mb-3">
+                        <span class="input-group-text" id="basic-addon1">Логин</span>
+                        <input type="text" class="form-control" id="login">
+                    </div>
+                    <div class="input-group mb-3">
+                        <span class="input-group-text" id="basic-addon1">Пароль</span>
+                        <input type="text" class="form-control" id="password">
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Закрыть</button>
+                    <button type="button" class="btn btn-primary" onclick='sign_in()'>Войти</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    
+    <div class="modal fade" id="exampleModal1" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">Регистрация</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+                </div>
+                <div class="modal-body">
+                    <label class="form-label" id="Wg1"></label>
+                    <div class="input-group mb-3">
+                        <span class="input-group-text" id="basic-addon1">Логин</span>
+                        <input type="text" class="form-control" id="new_login">
+                    </div>
+                    <div class="input-group mb-3">
+                        <span class="input-group-text" id="basic-addon1">Пароль</span>
+                        <input type="text" class="form-control" id="new_password">
+                    </div>
+                    <div class="input-group mb-3">
+                        <span class="input-group-text" id="basic-addon1">Электронная почта</span>
+                        <input type="text" class="form-control" id="new_email">
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Закрыть</button>
+                    <button type="button" class="btn btn-primary" onclick='sign_up()'>Зарегистрироваться</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+
+
+
+</html>

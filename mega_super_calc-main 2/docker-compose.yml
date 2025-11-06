@@ -1,0 +1,26 @@
+version: "3.8"
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: always
+    environment:
+      - POSTGRES_PASSWORD=${DB_PASS}
+    volumes:
+     - db:/var/lib/postgresql/data
+  flask:
+    links:
+      - postgres:postgres
+    environment:
+      - APP_HOST=${APP_HOST}
+      - APP_PORT=${APP_PORT}
+      - DB_PORT=${DB_PORT}
+      - DB_HOST=${DB_HOST}
+      - DB_NAME=${DB_NAME}
+      - DB_USER=${DB_USER}
+      - DB_PASS=${DB_PASS}
+    build: .
+    restart: always
+    ports:
+      - ${APP_PORT}:${APP_PORT}
+volumes:
+  db:
